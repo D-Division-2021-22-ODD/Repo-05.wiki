@@ -9,4 +9,4 @@
 
 ## INTRODUCTION
 
-In the growing generation MUSICAL BOTS are generally designed to process semi-automatically, manually or automatically by humans to serve the basic and required necessities in the field of Music. Through this artificial intelligence bots , humans are able to accomplish all the challenges faced in the music industry.
+In the growing generation Musical bots are generally designed to process semi-automatically, manually or automatically by humans to serve the basic and required necessities in the field of Music. Through this artificial intelligence bots , humans are able to accomplish all the challenges faced in the music industry.
