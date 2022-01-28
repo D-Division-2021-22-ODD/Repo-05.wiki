@@ -2,7 +2,7 @@
 
 A school in Hubballi wishes to set up a musical instrument room. To build craze among little kids ,the school is looking for some robots that can play musical instruments and entertain kids.
 
-3.1 Question and Answer
+## 3.1 Question and Answer
 
 |SI NO| Questions| Answer| Objective,Function,Constraint |
 |-----|----------|-------|-------------------------------|
@@ -22,7 +22,7 @@ A school in Hubballi wishes to set up a musical instrument room. To build craze 
 |14| Should the arms strike the drums?| Yes, all the drums according to the sequence| Function|
 |15| Should there be any power on and off switch for the bot?| Yes| Function|
 
-3.2  Basic Survey And Requirements
+## 3.2  Basic Survey And Requirements
 
 |SL NO| Basic Survey| Requirements|
 |-----|-------------|-------------|
@@ -32,7 +32,7 @@ A school in Hubballi wishes to set up a musical instrument room. To build craze 
 |4| Number of Drums and Cymbals| 2 drums 2 cymbals|
 |5| Material of sticks used| Cane sticks|
 
-3.3 Identifying Clients Objectives
+## 3.3 Identifying Clients Objectives
 
 |SL NO| Objectives|
 |-----|-----------|
@@ -48,7 +48,7 @@ A school in Hubballi wishes to set up a musical instrument room. To build craze 
 Design a bot that serves all the required objectives i.e, The bot should be semi-automatic,The bot should be portable, It should be able to play electric drums and cymbals, Play the music with different light effects, Change the tunes according to the sequence,  It should be battery based.
 
 
-3.4 Identify Constraints
+## 3.4 Identify Constraints
 
 |SL NO| Constraints|
 |-----|------------|
@@ -63,7 +63,7 @@ Design a bot that serves all the required objectives i.e, The bot should be semi
 
 Design a bot that serves all the required criteria i.e, The bot should be semi-automatic,The bot should be portable, It should be able to play electric drums and cymbals, Play the music with different light effects, Change the tunes according to the sequence,  It should be battery based.  The size of the bot should be 2ft*2ft*2ft, It should continuously for 1 hour, Control the speed of sticks, The price of bot should not exceed above 6000rs,The bot should be ready within the duration of 3 months.
 
-3.5 Establishing Functions
+## 3.5 Establishing Functions
 
 |SL NO| Functions|
 |-----|----------|
