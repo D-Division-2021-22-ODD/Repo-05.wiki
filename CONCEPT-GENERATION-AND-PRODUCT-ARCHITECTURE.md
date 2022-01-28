@@ -14,17 +14,31 @@
 
 |SL NO| Sub Functions| Means 1| Mean 2| Means 3| Means 4|
 |-----|--------------|--------|-------|--------|--------|
-|1| Spectrum display| LCD 16*2| LED Display| 7 segment display| |
-|2| Keyboard| IR Remote| Push button| Touch screen| |
-|3| Robotic Arm| Scissor| Grabber arm| Curtain holder mechanism| |
-|4| Control over playing music| Movement of motor| Control over sticks| Pendulum system| |
-|5| PIR sensor| IR Sensor| Color sensor| LDR (light sensor)| |
-|6| DIP switch DPST| Physical buttons| Servo switch| IR mini remote or RF mini remote| |
-|7| Stepper motor| Gear motor| Dc motor with encoder | servo motor| |
-|8| Beep| LED light| piezo | Neo pixel| |
-|9| Push button | IR Remote| IR sensor| Slideswitch
+|1|Display the tunes| Spectrum display| LCD 16*2| LED Display| 7 segment display| 
+|2|Accept the user's input| Keyboard| IR Remote| Push button| Touch screen| 
+|3|Hold the sticks| Robotic Arm| Scissor| Grabber arm| Curtain holder mechanism| 
+|4|Strike the cups| Control over playing music| Movement of motor| Control over sticks| Pendulum system| 
+|5|Sense the cup| PIR sensor| IR Sensor| Color sensor| LDR (light sensor)| 
+|6|Option to on and off the bot| DIP switch DPST| Physical buttons| Servo switch| IR mini remote or RF mini remote| 
+|7|Rotate the bot by required angle| Stepper motor| Gear motor| Dc motor with encoder | servo motor| 
+|8|Indicate after completing the tune| Beep| LED light| piezo | Neo pixel| 
+|9|Working on the input| Push button | IR Remote| IR sensor| Slideswitch|
 
 ## 4.4 Generated concepts 
+
+Selection of means for each concepts
+
+|SL NO| Sub functions| Concept 1| Concept 2| Concept 3| Concept 4|
+|-----|--------------|----------|----------|----------|----------|
+|1| Display of tunes| LED Display| 7 Segment display| LCD 16*2 | LCD 16*2|
+|2| Accept user's input| Button| Touhscreen| Button| IR remote|
+|3| Hold the sticks| Curtain holder mechanism| Robot arms| Robotic arm| Robotic arm|
+|4| Movement of sticks| Arduino uno R3| micro bit| Arudino uno |Pololu simple motor controller|
+|5| Strike the drums| Control over sticks| Pendulum system| Control playing music| Pendulum system|
+|6| Sense the drums| LDR( Light Sensor)| Colour Sensor| IR sensor| PIR sensor|
+|7| Option to on & off the bot| IR or RF mini remote| Physical button| Servo switch| DC motor with Encoder|
+|8| Rotate the bot by required angle| Gear motor| Servo motor| Stepper motor| DC motor with encoder|
+|9| Indicate after completing tune| Neo pixel| Beep| LED Light| Piezo|
 
 
 ## Designs -
