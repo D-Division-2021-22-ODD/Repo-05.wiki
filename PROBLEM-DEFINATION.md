@@ -1,5 +1,7 @@
 ## NEED STATEMENT
 
+
+
 3.1 Question and Answer
 
 |SI NO| Questions| Answer| Objective,Function,Constraint |
@@ -27,8 +29,8 @@
 |1| What should be the cost of bot| should not exceed 4000rs|
 |2| Should the bot be user friendly| Yes|
 |3| Should there be movement of arms| Yes|
-|4| 
-|5|
+|4| Number of Drums and Cymbals| 2 drums 2 cymbals|
+|5| Material of sticks used| Cane sticks|
 
 3.3 Identifying Clients Objectives
 
