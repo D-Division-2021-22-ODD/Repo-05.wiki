@@ -10,6 +10,8 @@
 ## 4.2 Function Tree
 
 
+![Function tree](https://user-images.githubusercontent.com/97273180/151476149-9a973bfc-0b7a-4f76-9729-2e5521716855.jpg)
+
 ## 4.3 Morphological Chart
 
 |SL NO| Sub Functions| Means 1| Mean 2| Means 3| Means 4|
@@ -41,5 +43,18 @@ Selection of means for each concepts
 |9| Indicate after completing tune| Neo pixel| Beep| LED Light| Piezo|
 
 
-## Designs -
+## Designs 
+##Concept 1
+
+![IMG_20220128_075451](https://user-images.githubusercontent.com/97273180/151476536-bc1a5c1d-b0ae-465e-83e4-c8f4d7c444c6.jpg)
+##Concept 2
+
+
+
+##Concept 3
+![IMG-20220128-WA0002](https://user-images.githubusercontent.com/97273180/151477024-d611c4ce-75dc-47f4-b57a-852efbf69ea9.jpg)
+
+##Concept 4
+
+![IMG-20220128-WA0004](https://user-images.githubusercontent.com/97273180/151477654-c3ac07d4-d660-4f12-9902-1c8890464faf.jpg)
 
