@@ -1,4 +1,4 @@
-## Gathering Pertinent Information
+## 2. Gathering Pertinent Information
 
 ##MUSICAL BOT
 
