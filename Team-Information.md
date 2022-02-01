@@ -1,4 +1,4 @@
-## Team Information
+## 1. Team Information
 
 |SI NO|Student Name|Student USN|Roll No.|
 |-----|------------|-----------|--------|
