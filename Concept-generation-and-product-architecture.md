@@ -46,15 +46,26 @@ Selection of means for each concepts
 ## Designs 
 ##Concept 1
 
-![IMG_20220128_075451](https://user-images.githubusercontent.com/97273180/151476536-bc1a5c1d-b0ae-465e-83e4-c8f4d7c444c6.jpg)
+![IMG_20220201_131622](https://user-images.githubusercontent.com/97273180/151931022-ec6a5846-1499-43e6-a5b4-d162b34f177c.jpg)
+
+
+
 ##Concept 2
+
+
+![IMG-20220201-WA0007](https://user-images.githubusercontent.com/97273180/151931637-6f878bbd-df7a-4289-987b-7b312179b832.jpg)
+
 
 
 
 ##Concept 3
-![IMG-20220128-WA0002](https://user-images.githubusercontent.com/97273180/151477024-d611c4ce-75dc-47f4-b57a-852efbf69ea9.jpg)
+
+![IMG-20220201-WA0005](https://user-images.githubusercontent.com/97273180/151931927-22152930-bae4-4d89-8b6f-64eb523c4f53.jpg)
+
+
 
 ##Concept 4
 
-![IMG-20220128-WA0004](https://user-images.githubusercontent.com/97273180/151477654-c3ac07d4-d660-4f12-9902-1c8890464faf.jpg)
+![IMG-20220201-WA0008](https://user-images.githubusercontent.com/97273180/151931475-69bbf345-8d39-4649-87cb-da9b2539e4c4.jpg)
+
 
