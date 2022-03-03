@@ -22,6 +22,7 @@ e.
 
 f.
 
+![PT6](https://user-images.githubusercontent.com/97273469/156523123-2f18f099-2762-4632-a386-79da90e0f5e2.jpg)
 
 
 
