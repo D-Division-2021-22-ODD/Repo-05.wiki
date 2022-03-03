@@ -40,5 +40,7 @@ j.
 
 ![PT10](https://user-images.githubusercontent.com/97273469/156523724-92613f49-315b-48d7-aac0-1a28ca914a3a.jpg)
 
+CIRCUIT DIAGRAM
 
+a.
 
