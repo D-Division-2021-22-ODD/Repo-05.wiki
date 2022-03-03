@@ -36,4 +36,9 @@ i.
 
 ![PT9](https://user-images.githubusercontent.com/97273469/156523625-51159339-a288-4a7b-8fb5-88d0e35ff961.jpg)
 
+j.
+
+![PT10](https://user-images.githubusercontent.com/97273469/156523724-92613f49-315b-48d7-aac0-1a28ca914a3a.jpg)
+
+
 
