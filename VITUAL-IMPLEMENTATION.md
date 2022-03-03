@@ -1,7 +1,13 @@
 COMPONENTS
 
 a.
+
 ![PT1](https://user-images.githubusercontent.com/97273469/156521415-431dfacb-1bdc-4a13-97c2-782d5aef0879.jpg)
+
 b.
+
 ![PT2](https://user-images.githubusercontent.com/97273469/156521789-47e25e43-c7b5-41c1-a606-e91e349edd31.jpg)
+
 c.
+
+![PT3](https://user-images.githubusercontent.com/97273469/156521953-cfa2ab98-4aa0-441f-af25-596b133a96ce.jpg)
