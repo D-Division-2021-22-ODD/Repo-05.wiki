@@ -44,3 +44,6 @@ CIRCUIT DIAGRAM
 
 a.
 
+![CIRCUIT DIAGRAM](https://user-images.githubusercontent.com/97273469/156523919-1ce31912-12d1-4d05-a1ff-bfd2f87306ee.jpg)
+
+
